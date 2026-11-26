@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="client/public/vite.svg" alt="Logo" width="120" />
+  <img src="client/public/favicon.svg" alt="Logo" width="120" />
 </p>
 
 <h1 align="center">🕶️ Sunglasses Ecommerce App</h1>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <!-- frame top bar + temples -->
+  <path d="M6 24.5 H58" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- lenses -->
+  <path d="M9 24 H29 V31 Q29 42 19 42 Q9 42 9 31 Z" fill="#fff"/>
+  <path d="M35 24 H55 V31 Q55 42 45 42 Q35 42 35 31 Z" fill="#fff"/>
+  <!-- bridge -->
+  <path d="M28 27 Q32 23.5 36 27" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <!-- reflections -->
+  <path d="M13.5 29 L18 33.5" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>
+  <path d="M39.5 29 L44 33.5" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>
+</svg>
